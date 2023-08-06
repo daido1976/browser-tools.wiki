@@ -1,1 +1,2 @@
+- https://browser-tools.pages.dev/
 - https://dash.cloudflare.com/455f549e1909e98b7afd8606e71109b8/pages/view/browser-tools
